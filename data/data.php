@@ -44768,6 +44768,14 @@ return [
 		'comments' => [
 		],
 	],
+	'getadri.app' => [
+		'suffix' => 'getadri.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Adri AI : https://getadri.ai',
+			'Submitted by Adri AI Security <security@getadri.app>',
+		],
+	],
 	'africa.com' => [
 		'suffix' => 'africa.com',
 		'type' => 'PRIVATE',
@@ -50512,6 +50520,14 @@ return [
 		'comments' => [
 		],
 	],
+	'onamp.dev' => [
+		'suffix' => 'onamp.dev',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Amp Frontier Corporation : https://ampcode.com/',
+			'Submitted by Quinn Slack <security@ampcode.com>',
+		],
+	],
 	'opentunnel.xyz' => [
 		'suffix' => 'opentunnel.xyz',
 		'type' => 'PRIVATE',
@@ -52141,6 +52157,14 @@ return [
 		'suffix' => 'preview.csb.app',
 		'type' => 'PRIVATE',
 		'comments' => [
+		],
+	],
+	'codigate.app' => [
+		'suffix' => 'codigate.app',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Codicon : https://codigate.nl',
+			'Submitted by Codigate security team <security@codigate.nl>',
 		],
 	],
 	'co.nl' => [
@@ -58430,6 +58454,14 @@ return [
 		'comments' => [
 			'Infusion : https://infusion.cloud',
 			'Submitted by Ana Pessoa <suporte@infusion.cloud>',
+		],
+	],
+	'int.yt' => [
+		'suffix' => 'int.yt',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'Intent : https://www.int.yt/',
+			'Submitted by Intent Team <admin@int.yt>',
 		],
 	],
 	'ac.leg.br' => [
@@ -67082,6 +67114,14 @@ return [
 		'comments' => [
 			'WebWaddle Ltd : https://webwaddle.com/',
 			'Submitted by Merlin Glander <hostmaster@webwaddle.com>',
+		],
+	],
+	'wwxx.uk' => [
+		'suffix' => 'wwxx.uk',
+		'type' => 'PRIVATE',
+		'comments' => [
+			'WENTIAN : https://wwxx.uk',
+			'Submitted by WENTIAN maintainers <admin@wwxx.uk>',
 		],
 	],
 	'remotewd.com' => [
